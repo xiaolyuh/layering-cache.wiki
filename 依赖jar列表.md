@@ -1,4 +1,4 @@
-**2.0.0版本：**
+**2.0.0及以上版本：**
 ```xml
 <dependency>
 	<groupId>org.springframework.data</groupId>
@@ -54,7 +54,7 @@
 	<version>1.9.2</version>
 </dependency>
 ```
-**1.1.9版本：**
+**1.1.9及以下版本：**
 ```xml  
 <dependency>
 	<groupId>org.springframework.data</groupId>
