@@ -59,7 +59,9 @@ public class User implements Serializable {
 
 环境：
 OS: mac os x 
+
 CPU: 2.6 GHz 六核Intel Core i7
+
 内存: 16 GB 2667 MHz DDR4
 
 测试结果：
