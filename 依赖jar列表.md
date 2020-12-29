@@ -50,6 +50,12 @@
 
 <dependency>
     <groupId>io.protostuff</groupId>
+    <artifactId>protostuff-core</artifactId>
+    <version>1.7.2</version>
+</dependency>
+
+<dependency>
+    <groupId>io.protostuff</groupId>
     <artifactId>protostuff-runtime</artifactId>
     <version>1.7.2</version>
 </dependency>
@@ -108,6 +114,12 @@
     <groupId>com.fasterxml.jackson.core</groupId>
     <artifactId>jackson-databind</artifactId>
     <version>2.9.9</version>
+</dependency>
+
+<dependency>
+    <groupId>io.protostuff</groupId>
+    <artifactId>protostuff-core</artifactId>
+    <version>1.7.2</version>
 </dependency>
 
 <dependency>
