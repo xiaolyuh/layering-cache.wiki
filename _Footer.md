@@ -6,6 +6,12 @@
 
 github 地址：https://github.com/xiaolyuh/layering-cache
 
-微信：
+# 捐赠
+项目的发展离不开你的支持，请作者喝杯咖啡吧！
 
-![微信](https://img-blog.csdnimg.cn/2020122516245862.png)
+![微信-支付宝](https://github.com/xiaolyuh/layering-cache/blob/master/images/pay.jpg)
+
+# 技术支持
+添加微信记得备注 ```layering-cache```。
+
+![微信](https://github.com/xiaolyuh/layering-cache/blob/master/images/wx.jpg)
